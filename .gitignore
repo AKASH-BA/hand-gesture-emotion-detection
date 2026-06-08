@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Node
+node_modules/
+frontend/build/
+.env.local
+.env.production
+
+# Editor
+.vscode/
+.idea/
+*.DS_Store
+
+# Docker
+*.log
